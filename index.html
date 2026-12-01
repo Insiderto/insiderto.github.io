@@ -3,65 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Rafael Kamaltinov - Senior Frontend Developer. Expert in React, TypeScript, Angular, and building high-performance web applications.">
-    <meta name="theme-color" content="#0a0a0f">
+    <meta name="description" content="Rafael Kamaltinov - Senior Frontend Developer. React, TypeScript, Angular, high-performance web applications.">
+    <meta name="theme-color" content="#f3f2ef">
     <title>Rafael Kamaltinov | Senior Frontend Developer</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="images/icons8-cv-office-32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script crossorigin="anonymous" src="https://kit.fontawesome.com/ece80580e9.js"></script>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <button id="mobile-menu-toggle" aria-label="Toggle menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            <nav id="nav-menu">
-                <a href="#experience"><i class="fa-solid fa-briefcase"></i>Experience</a>
-                <a href="#skills"><i class="fa-solid fa-code"></i>Skills</a>
-                <a href="#education"><i class="fa-solid fa-graduation-cap"></i>Education</a>
-                <a href="#additional"><i class="fa-solid fa-user"></i>About</a>
-                <a href="#" onclick="window.print(); return false;"><i class="fa-solid fa-print"></i>Print</a>
-            </nav>
-        </div>
-    </header>
+    <div class="toolbar">
+        <button type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
 
-    <main class="container">
-        <!-- Hero Section -->
-        <section class="hero">
-            <img src="images/avatar.jpg" alt="Rafael Kamaltinov" class="avatar">
-            <h1>Rafael Kamaltinov</h1>
-            <p class="title">Senior Frontend Developer</p>
-
-            <div class="contact-grid">
-                <div class="contact-item">
-                    <i class="fa-solid fa-envelope"></i>
+    <main class="page">
+        <header class="cv-header">
+            <div>
+                <h1>Rafael Kamaltinov</h1>
+                <p class="role">Senior Frontend Developer</p>
+                <p class="contacts">
                     <a href="mailto:alonixg47@gmail.com">alonixg47@gmail.com</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>Prague, Czech Republic</span>
-                </div>
+                    <span class="sep">·</span>
+                    Prague, Czech Republic
+                </p>
             </div>
-        </section>
+            <img src="images/avatar.jpg" alt="Rafael Kamaltinov" class="photo">
+        </header>
 
-        <!-- Experience Section -->
-        <section id="experience">
-            <div class="section-header">
-                <i class="fa-solid fa-briefcase"></i>
-                <h2>Experience</h2>
-            </div>
+        <section>
+            <h2>Experience</h2>
 
-            <article class="experience-card">
-                <div class="experience-header">
-                    <div>
-                        <h3>Senior Frontend Developer</h3>
-                        <span class="company">Similarweb</span>
-                    </div>
-                    <div class="experience-meta">
-                        <span><i class="fa-regular fa-calendar"></i>Jun 2024 - Present</span>
-                        <span><i class="fa-solid fa-location-dot"></i>Prague, Czech Republic</span>
-                    </div>
+            <article class="job">
+                <div class="job-head">
+                    <h3>Senior Frontend Developer, <span class="company">Similarweb</span></h3>
+                    <span class="dates">Jun 2024 – Present</span>
                 </div>
+                <p class="place">Prague, Czech Republic</p>
                 <ul>
                     <li>Architected critical platform infrastructure including Shared UI Components, Charts Plugins, and Extensions adopted across multiple product teams</li>
                     <li>Built AI-assisted analytics tools with focus on system reliability and intuitive user experience</li>
@@ -70,17 +48,12 @@
                 </ul>
             </article>
 
-            <article class="experience-card">
-                <div class="experience-header">
-                    <div>
-                        <h3>Frontend Developer</h3>
-                        <span class="company">Semrush</span>
-                    </div>
-                    <div class="experience-meta">
-                        <span><i class="fa-regular fa-calendar"></i>Mar 2024 - Jun 2024</span>
-                        <span><i class="fa-solid fa-location-dot"></i>Prague, Czech Republic</span>
-                    </div>
+            <article class="job">
+                <div class="job-head">
+                    <h3>Frontend Developer, <span class="company">Semrush</span></h3>
+                    <span class="dates">Mar 2024 – Jun 2024</span>
                 </div>
+                <p class="place">Prague, Czech Republic</p>
                 <ul>
                     <li>Led code refactoring initiative and established comprehensive test coverage for core components</li>
                     <li>Introduced structured Changelog practices and unified component library standards</li>
@@ -88,17 +61,12 @@
                 </ul>
             </article>
 
-            <article class="experience-card">
-                <div class="experience-header">
-                    <div>
-                        <h3>Senior Frontend Developer</h3>
-                        <span class="company">Wrike</span>
-                    </div>
-                    <div class="experience-meta">
-                        <span><i class="fa-regular fa-calendar"></i>Jun 2019 - Mar 2024</span>
-                        <span><i class="fa-solid fa-location-dot"></i>Prague & Saint Petersburg</span>
-                    </div>
+            <article class="job">
+                <div class="job-head">
+                    <h3>Senior Frontend Developer, <span class="company">Wrike</span></h3>
+                    <span class="dates">Jun 2019 – Mar 2024</span>
                 </div>
+                <p class="place">Prague, Czech Republic &amp; Saint Petersburg, Russia</p>
                 <ul>
                     <li>Built sophisticated Gantt charts and high-performance Table Views for Wrike's project management platform</li>
                     <li>Worked across Angular Dart, React/TypeScript, Redux, React Query, Microfrontends, and Web Components</li>
@@ -108,17 +76,12 @@
                 </ul>
             </article>
 
-            <article class="experience-card">
-                <div class="experience-header">
-                    <div>
-                        <h3>Software Developer</h3>
-                        <span class="company">Gazprom Neft</span>
-                    </div>
-                    <div class="experience-meta">
-                        <span><i class="fa-regular fa-calendar"></i>Nov 2016 - Jun 2019</span>
-                        <span><i class="fa-solid fa-location-dot"></i>Tomsk, Russia</span>
-                    </div>
+            <article class="job">
+                <div class="job-head">
+                    <h3>Software Developer, <span class="company">Gazprom Neft</span></h3>
+                    <span class="dates">Nov 2016 – Jun 2019</span>
                 </div>
+                <p class="place">Tomsk, Russia</p>
                 <ul>
                     <li>Built real-time drilling parameter monitoring dashboards for operational decision-making</li>
                     <li>Developed full-stack applications with Vue.js frontends and ASP.NET Web API backends</li>
@@ -128,158 +91,44 @@
             </article>
         </section>
 
-        <!-- Skills Section -->
-        <section id="skills">
-            <div class="section-header">
-                <i class="fa-solid fa-code"></i>
-                <h2>Skills</h2>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h4><i class="fa-solid fa-laptop-code"></i> Languages</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">Dart</span>
-                        <span class="skill-tag">C#</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4><i class="fa-brands fa-react"></i> Frameworks</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">React</span>
-                        <span class="skill-tag">Angular</span>
-                        <span class="skill-tag">Vue.js</span>
-                        <span class="skill-tag">Next.js</span>
-                        <span class="skill-tag">Node.js</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4><i class="fa-solid fa-cubes"></i> State & Architecture</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Redux</span>
-                        <span class="skill-tag">React Saga</span>
-                        <span class="skill-tag">React Query</span>
-                        <span class="skill-tag">Microfrontends</span>
-                        <span class="skill-tag">Web Components</span>
-                        <span class="skill-tag">OOP</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4><i class="fa-solid fa-vial"></i> Testing</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Jest</span>
-                        <span class="skill-tag">Vitest</span>
-                        <span class="skill-tag">React Testing Library</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4><i class="fa-solid fa-toolbox"></i> Tools & Build</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Webpack</span>
-                        <span class="skill-tag">Vite</span>
-                        <span class="skill-tag">Storybook</span>
-                        <span class="skill-tag">GraphQL</span>
-                        <span class="skill-tag">Tailwind CSS</span>
-                        <span class="skill-tag">Sass</span>
-                    </div>
-                </div>
-            </div>
+        <section>
+            <h2>Skills</h2>
+            <dl class="defs">
+                <dt>Languages</dt>
+                <dd>JavaScript, TypeScript, HTML5, CSS3, Dart, C#</dd>
+                <dt>Frameworks</dt>
+                <dd>React, Angular, Vue.js, Next.js, Node.js</dd>
+                <dt>State &amp; Architecture</dt>
+                <dd>Redux, Redux Saga, React Query, Microfrontends, Web Components, OOP</dd>
+                <dt>Testing</dt>
+                <dd>Jest, Vitest, React Testing Library</dd>
+                <dt>Tools &amp; Build</dt>
+                <dd>Webpack, Vite, Storybook, GraphQL, Tailwind CSS, Sass</dd>
+            </dl>
         </section>
 
-        <!-- Education Section -->
-        <section id="education">
-            <div class="section-header">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <h2>Education</h2>
-            </div>
-
-            <div class="education-card">
-                <h3>Bachelor's Degree in Computer Science</h3>
-                <p class="institution">Industrial University of Tyumen</p>
-                <p class="details">
-                    <i class="fa-solid fa-building-columns"></i> Faculty of Automation Systems and Control
-                    <br>
-                    <i class="fa-regular fa-calendar"></i> Graduated 2016 | Tyumen, Russia
-                </p>
-            </div>
+        <section>
+            <h2>Education</h2>
+            <article class="job">
+                <div class="job-head">
+                    <h3>Bachelor's Degree in Computer Science, <span class="company">Industrial University of Tyumen</span></h3>
+                    <span class="dates">2016</span>
+                </div>
+                <p class="place">Faculty of Automation Systems and Control · Tyumen, Russia</p>
+            </article>
         </section>
 
-        <!-- Additional Section -->
-        <section id="additional">
-            <div class="section-header">
-                <i class="fa-solid fa-user"></i>
-                <h2>Additional Information</h2>
-            </div>
-
-            <div class="info-grid">
-                <div class="info-item">
-                    <i class="fa-solid fa-language"></i>
-                    <div>
-                        <p class="label">Languages</p>
-                        <p class="value">English (Upper-intermediate), Russian (Native)</p>
-                    </div>
-                </div>
-
-                <div class="info-item">
-                    <i class="fa-solid fa-passport"></i>
-                    <div>
-                        <p class="label">Work Authorization</p>
-                        <p class="value">Czech Republic Blue Card</p>
-                    </div>
-                </div>
-
-                <div class="info-item">
-                    <i class="fa-solid fa-heart"></i>
-                    <div>
-                        <p class="label">Interests</p>
-                        <p class="value">Game Development, IT Mentoring, Writing, Science</p>
-                    </div>
-                </div>
-            </div>
+        <section>
+            <h2>Additional Information</h2>
+            <dl class="defs">
+                <dt>Languages</dt>
+                <dd>English (Upper-intermediate), Russian (Native)</dd>
+                <dt>Work Authorization</dt>
+                <dd>Czech Republic Blue Card</dd>
+                <dt>Interests</dt>
+                <dd>Game Development, IT Mentoring, Writing, Science</dd>
+            </dl>
         </section>
     </main>
-
-    <footer class="container">
-        <p>Rafael Kamaltinov &copy; 2025</p>
-    </footer>
-
-    <!-- Download/Print Button -->
-    <button class="download-btn" onclick="window.print()" title="Download PDF / Print">
-        <i class="fa-solid fa-file-pdf"></i>
-        Download PDF
-    </button>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const menuToggle = document.getElementById('mobile-menu-toggle');
-            const navMenu = document.getElementById('nav-menu');
-
-            menuToggle.addEventListener('click', function() {
-                navMenu.classList.toggle('show');
-            });
-
-            // Close menu when clicking a link
-            navMenu.querySelectorAll('a').forEach(link => {
-                link.addEventListener('click', function() {
-                    navMenu.classList.remove('show');
-                });
-            });
-
-            // Close menu when clicking outside
-            document.addEventListener('click', function(event) {
-                if (!event.target.closest('header')) {
-                    navMenu.classList.remove('show');
-                }
-            });
-        });
-    </script>
 </body>
 </html>
